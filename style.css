@@ -1,3 +1,45 @@
-p{
+/* p{
+    color: red;
+} */
+#page{
+    color: green;
+}
+.hi{
+    color: black;
+}
+#but{
+    height: 200px;
+    width: 300px;
+    font-size: 50px;
+    margin: 50px 0 50px 0;
     color: blue;
+    background-color: rgb(241, 241, 7);
+}
+#sub{
+    /* margin-top: 50px;
+    margin-left: 50px; */
+    /* margin: 50px 0px 0px 50px; */
+    color: red;
+    background-color: rgb(13, 171, 234);
+}
+.int{
+    color: orangered;
+    
+}
+#div{
+    height: 200px;
+    width: 400px;
+    background-color: yellow;
+    /* display:flex;
+    justify-content: center;
+    align-items: center; */
+}
+#p{
+    color: red;
+    font-size: 20px;
+    /* margin: 40px 0 0 30px; */
+    /* margin-top: 40px;
+    margin-left: 50px; */
+    /* padding: 50px; */
+    margin: 50px;
 }
